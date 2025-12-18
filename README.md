@@ -65,8 +65,6 @@ python -m app.main
   4. Примеры корректного JSON.
   5. Запрет на любые пояснения или Markdown.
 
-**Пример prompt:** см. `prompts/query_parser_prompt.txt`.
-
 ---
 
 ## 🗄️ Загрузка JSON в базу
